@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.17.5](https://github.com/maki-it/LexTracker/compare/lextracker-v0.17.4...lextracker-v0.17.5) (2026-11-30)
+
+
+### Bug Fixes
+
+* **tests:** expect the month of the current week's Thursday in the week picker fallback ([#242](https://github.com/maki-it/LexTracker/issues/242)) ([30614a0](https://github.com/maki-it/LexTracker/commit/30614a08b9f97310fa589ce5a5dc64e35b87a54c))
+
+
+### Dependencies
+
+* **project:** lock file maintenance ([#241](https://github.com/maki-it/LexTracker/issues/241)) ([ba6c5ed](https://github.com/maki-it/LexTracker/commit/ba6c5eddef3ceabd02972c463dd14c26a785afbd))
+* **project:** update project dependencies ([#237](https://github.com/maki-it/LexTracker/issues/237)) ([b7c9bb1](https://github.com/maki-it/LexTracker/commit/b7c9bb1b89c7575cec462f56b49634d9b57d8a85))
+* **project:** update project dependencies ([#239](https://github.com/maki-it/LexTracker/issues/239)) ([ee3a772](https://github.com/maki-it/LexTracker/commit/ee3a7722a3c410961da179d851971060cf17ceaa))
+
 ## [0.17.4](https://github.com/maki-it/LexTracker/compare/lextracker-v0.17.3...lextracker-v0.17.4) (2026-11-11)
 
 
