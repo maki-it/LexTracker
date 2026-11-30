@@ -229,9 +229,12 @@ def test_week_picker_defaults_to_the_month_of_the_selected_week(logged_in):
     # Thursday of 2026-W01 is 1 January, although the week starts on 29 December.
     response = logged_in.get(reverse("tracking:week_picker"), {"week": "2026-W01"})
     assert response.context["month"] == date(2026, 1, 1)
-    # Nonsense falls back to the current month instead of failing.
+    # Nonsense falls back to the current week, and so to the month of that week's Thursday. That is not always
+    # the month of today: in the last days of a month the current week can already belong to the next one.
     response = logged_in.get(reverse("tracking:week_picker"), {"month": "foo", "week": "bar"})
-    assert response.context["month"] == timezone.localdate().replace(day=1)
+    today = timezone.localdate()
+    thursday = today - timedelta(days=today.weekday()) + timedelta(days=3)
+    assert response.context["month"] == thursday.replace(day=1)
 
 
 def test_week_picker_dots_count_the_entries_of_a_day(logged_in, user, task):
