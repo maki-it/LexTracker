@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.17.6](https://github.com/maki-it/LexTracker/compare/lextracker-v0.17.5...lextracker-v0.17.6) (2026-12-28)
+
+
+### Dependencies
+
+* **project:** update dependency django to v6.1.4 [security] ([#243](https://github.com/maki-it/LexTracker/issues/243)) ([de904f6](https://github.com/maki-it/LexTracker/commit/de904f69e493ca1b72691b3f5e4c317750eab30e))
+* **python:** update python to &gt;=3.15.3 ([#247](https://github.com/maki-it/LexTracker/issues/247)) ([e25831e](https://github.com/maki-it/LexTracker/commit/e25831e26c0cd67ffe946ffaef8496e82f48dff9))
+
 ## [0.17.5](https://github.com/maki-it/LexTracker/compare/lextracker-v0.17.4...lextracker-v0.17.5) (2026-11-30)
 
 
